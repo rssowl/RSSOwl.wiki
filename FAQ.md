@@ -2,73 +2,198 @@
 <ul>
   <li><a href="#item_runcleanup" style="color: darkblue;"><b>General Advise before reading on</b></a></li>
   <li><a href="#item_6">RSSOwl stopped working. What shall I do?</a></li>
-  <li><a href="/help#item_6g" style="">RSSOwl consumes too much memory. What can I do?</a></li>
-  <li><a href="/help#item_6j">RSSOwl fails to create a Browser for reading news (Linux)!</a></li>
-  <li><a href="/help#item_6c">How can I get the best performance out of RSSOwl?</a></li>
-  <li><a href="/help#item_6d">Why is the profile folder consuming so much disk space?</a></li>
-  <li><a href="/help#item_5">Is there any log to find out about issues while running RSSOwl?</a></li>
-  <li><a href="/help#item_6a">The embedded browser is not showing any content for a news, why?</a></li>
-  <li><a href="/help#item_6aa">RSSOwl behaves weird with GTK 2.18 (like Ubuntu and Fedora 12)</a></li>
-  <li><a href="/help#item_64">How can I run RSSOwl on Windows 64 Bits?</a></li>
-  <li><a href="/help#item_langerror">RSSOwl is not using the language if selected, why?</a></li>
-  <li><a href="/help#item_macfirewall">On Mac I am always being asked to allow incoming network connections for RSSOwl, why?</a></li>
-  <li><a href="/help#item_langtrans">Some words in RSSOwl are wrong or not translated in my version</a></li>
-  <li><a href="/help#item_6b">I found a bug or would like to suggest an enhancement. Where can I report it?</a></li>
+  <li><a href="#item_6g" style="">RSSOwl consumes too much memory. What can I do?</a></li>
+  <li><a href="#item_6j">RSSOwl fails to create a Browser for reading news (Linux)!</a></li>
+  <li><a href="#item_6c">How can I get the best performance out of RSSOwl?</a></li>
+  <li><a href="#item_6d">Why is the profile folder consuming so much disk space?</a></li>
+  <li><a href="#item_5">Is there any log to find out about issues while running RSSOwl?</a></li>
+  <li><a href="#item_6a">The embedded browser is not showing any content for a news, why?</a></li>
+  <li><a href="#item_6aa">RSSOwl behaves weird with GTK 2.18 (like Ubuntu and Fedora 12)</a></li>
+  <li><a href="#item_64">How can I run RSSOwl on Windows 64 Bits?</a></li>
+  <li><a href="#item_langerror">RSSOwl is not using the language if selected, why?</a></li>
+  <li><a href="#item_macfirewall">On Mac I am always being asked to allow incoming network connections for RSSOwl, why?</a></li>
+  <li><a href="#item_langtrans">Some words in RSSOwl are wrong or not translated in my version</a></li>
+  <li><a href="#item_6b">I found a bug or would like to suggest an enhancement. Where can I report it?</a></li>
 </ul>
 
 <b>Install and Update questions:</b><br />
 <ul>
-  <li><a href="/help#item_0">What are the requirements to run RSSOwl?</a></li>
-  <li><a href="/help#item_1">I am not sure if I use the latest RSSOwl version.</a></li>
-  <li><a href="/help#item_2">How do I update from previous versions?</a></li>
-  <li><a href="/help#item_2a">Why is the automatic update not working?</a></li>
-  <li><a href="/help#item_3">How do I update from RSSOwl 1 to RSSOwl 2?</a></li>
-  <li><a href="/help#item_4">How do I install RSSOwl into Eclipse?</a></li>
-  <li><a href="/help#item_4a">Can RSSOwl be installed silently and unattended?</a></li>
-  <li><a href="/help#item_4aa">How do I specify the location of the profile folder?</a></li>
-  <li><a href="/help#item_4b">Is it possible to install RSSOwl with a preset list of feeds?</a></li>
+  <li><a href="#item_0">What are the requirements to run RSSOwl?</a></li>
+  <li><a href="#item_1">I am not sure if I use the latest RSSOwl version.</a></li>
+  <li><a href="#item_2">How do I update from previous versions?</a></li>
+  <li><a href="#item_2a">Why is the automatic update not working?</a></li>
+  <li><a href="#item_3">How do I update from RSSOwl 1 to RSSOwl 2?</a></li>
+  <li><a href="#item_4">How do I install RSSOwl into Eclipse?</a></li>
+  <li><a href="#item_4a">Can RSSOwl be installed silently and unattended?</a></li>
+  <li><a href="#item_4aa">How do I specify the location of the profile folder?</a></li>
+  <li><a href="#item_4b">Is it possible to install RSSOwl with a preset list of feeds?</a></li>
 </ul>
 
 <b>General questions:</b><br />
 <ul>
-  <li><a href="/help#item_7">Is there any tutorial available?</a></li>
-  <li><a href="/help#item_uselang">Can I use RSSOwl in my language?</a></li>
-  <li><a href="/help#item_7a">How can I start RSSOwl with specific parameters?</a></li>
-  <li><a href="/help#item_9">What are the supported arguments of the launcher of RSSOwl?</a></li>
-  <li><a href="/help#item_10">How do I disable the splash-screen on startup?</a></li>
-  <li><a href="/help#item_10a">What are the steps to use Mozilla as Browser in RSSOwl?</a></li>
-  <li><a href="/help#item_10b">Ctrl+C stops working when I use Mozilla as Browser!</a></li> 
-  <li><a href="/help#item_hotlink">Some images are not being displayed in articles, why?</a></li> 
-  <li><a href="/help#item_10c">Is it risky to use Internet Explorer in RSSOwl?</a></li> 
-  <li><a href="/help#item_notkeys">What key bindings does the notifier support?</a></li>  
-  <li><a href="/help#item_10d">How can I bring back the Internet Explorer as Browser in RSSOwl on Windows?</a></li>
-  <li><a href="/help#item_10d1">I am hearing annoying click sounds while using RSSOwl</a></li>
-  <li><a href="/help#item_10d2">RSSOwl refuses to open my feed on startup!</a></li>
-  <li><a href="/help#item_10e">Can links open external in the background?</a></li>
-  <li><a href="/help#item_11a">Is it possible to use RSSOwl on a different PC and keep my settings and articles?</a></li>
-  <li><a href="/help#item_11aa">Is it possible to import subscriptions from Google Reader?</a></li>
-  <li><a href="/help#item_11b">Which newsfeed formats are supported?</a></li>
-  <li><a href="/help#item_11b1">What are the steps to install an add-on to RSSOwl?</a></li>
-  <li><a href="/help#item_11b2">What are the steps to uninstall an add-on from RSSOwl?</a></li>
-  <li><a href="/help#item_11ba">Can I read my newsgroups in RSSOwl?</a></li>
-  <li><a href="/help#item_11c">How can I search for more news feeds?</a></li>
-  <li><a href="/help#item_11d">Is it possible to read Newsfeeds from a source that needs authentification?</a></li>
-  <li><a href="/help#item_11d1">Is it possible have different authentification for the same feed?</a></li>
-  <li><a href="/help#item_11e">Is it possible to use a proxy server with RSSOwl?</a></li>
-  <li><a href="/help#item_ntlm">Is it possible to use a NTLM proxy server with RSSOwl?</a></li>
-  <li><a href="/help#item_proxyauth">Why am I asked for proxy credentials on each startup?</a></li>
-  <li><a href="/help#item_12a">Is it possible to filter out media content from news?</a></li>
-  <li><a href="/help#item_pdf">Is it possible to convert an article to PDF?</a></li>
-  <li><a href="/help#item_12b">What are the steps to show Flash content on Linux?</a></li>
-  <li><a href="/help#item_12c">Why do I see duplicate news or old news marked as updated or missing news?</a></li>
-  <li><a href="/help#item_13">Why is RSSOwl 2.0 consuming more memory compared to 1.x?</a></li>
-  <li><a href="/help#item_14">Why is RSSOwl 2.0 15 MB in size compared to 5 MB for RSSOwl 1.x?</a></li>
-  <li><a href="/help#item_15">Is it possible to contact the developers?</a></li>
-  <li><a href="/help#item_16">Is there instructions on how to build RSSOwl from source?</a></li>
-  <li><a href="/help#item_17">I have a question that is not answered in this FAQ. What can I do?</a></li>
+  <li><a href="#item_7">Is there any tutorial available?</a></li>
+  <li><a href="#item_uselang">Can I use RSSOwl in my language?</a></li>
+  <li><a href="#item_7a">How can I start RSSOwl with specific parameters?</a></li>
+  <li><a href="#item_9">What are the supported arguments of the launcher of RSSOwl?</a></li>
+  <li><a href="#item_10">How do I disable the splash-screen on startup?</a></li>
+  <li><a href="#item_10a">What are the steps to use Mozilla as Browser in RSSOwl?</a></li>
+  <li><a href="#item_10b">Ctrl+C stops working when I use Mozilla as Browser!</a></li> 
+  <li><a href="#item_hotlink">Some images are not being displayed in articles, why?</a></li> 
+  <li><a href="#item_10c">Is it risky to use Internet Explorer in RSSOwl?</a></li> 
+  <li><a href="#item_notkeys">What key bindings does the notifier support?</a></li>  
+  <li><a href="#item_10d">How can I bring back the Internet Explorer as Browser in RSSOwl on Windows?</a></li>
+  <li><a href="#item_10d1">I am hearing annoying click sounds while using RSSOwl</a></li>
+  <li><a href="#item_10d2">RSSOwl refuses to open my feed on startup!</a></li>
+  <li><a href="#item_10e">Can links open external in the background?</a></li>
+  <li><a href="#item_11a">Is it possible to use RSSOwl on a different PC and keep my settings and articles?</a></li>
+  <li><a href="#item_11aa">Is it possible to import subscriptions from Google Reader?</a></li>
+  <li><a href="#item_11b">Which newsfeed formats are supported?</a></li>
+  <li><a href="#item_11b1">What are the steps to install an add-on to RSSOwl?</a></li>
+  <li><a href="#item_11b2">What are the steps to uninstall an add-on from RSSOwl?</a></li>
+  <li><a href="#item_11ba">Can I read my newsgroups in RSSOwl?</a></li>
+  <li><a href="#item_11c">How can I search for more news feeds?</a></li>
+  <li><a href="#item_11d">Is it possible to read Newsfeeds from a source that needs authentification?</a></li>
+  <li><a href="#item_11d1">Is it possible have different authentification for the same feed?</a></li>
+  <li><a href="#item_11e">Is it possible to use a proxy server with RSSOwl?</a></li>
+  <li><a href="#item_ntlm">Is it possible to use a NTLM proxy server with RSSOwl?</a></li>
+  <li><a href="#item_proxyauth">Why am I asked for proxy credentials on each startup?</a></li>
+  <li><a href="#item_12a">Is it possible to filter out media content from news?</a></li>
+  <li><a href="#item_pdf">Is it possible to convert an article to PDF?</a></li>
+  <li><a href="#item_12b">What are the steps to show Flash content on Linux?</a></li>
+  <li><a href="#item_12c">Why do I see duplicate news or old news marked as updated or missing news?</a></li>
+  <li><a href="#item_13">Why is RSSOwl 2.0 consuming more memory compared to 1.x?</a></li>
+  <li><a href="#item_14">Why is RSSOwl 2.0 15 MB in size compared to 5 MB for RSSOwl 1.x?</a></li>
+  <li><a href="#item_15">Is it possible to contact the developers?</a></li>
+  <li><a href="#item_16">Is there instructions on how to build RSSOwl from source?</a></li>
+  <li><a href="#item_17">I have a question that is not answered in this FAQ. What can I do?</a></li>
 </ul>
 
 <!-- Answers Start Here -->
+
+<!--<p class="faqentry" id="item_unsub">Unsubscribing from Google Reader</p>
+<p>
+	Google will stop the Google Reader service end of June. To unsubscribe from Google Reader follow these simple steps:
+	<ul>
+		<li>In RSSOwl select Tools | Unsubscribe from Google Reader</li>
+		<li>Read the warning message, this action can not be undone</li>
+		<li>Click unsubscribe</li>
+		<li>Wait until the operation has finished</li>
+	</ul>
+  You can also delete your google credentials (Preferences | Passwords), however you should only do so if you decided to delete all feeds from the
+  Google Reader archive. Otherwise, if you ever want to reload one of the synchronized feeds, you would still be asked for the password. Once you have
+  removed all those feeds, we suggest to restart once to let RSSOwl finish some last synchronizations and then you can remove the credentials.
+  <br />
+  <br />
+	Currently we are not planning to support another synchronization service. If this status changes, we will announce it in our blog.
+</p>
+
+<p class="faqentry" id="item_gr">Details on RSSOwls support for Google Reader articles synchronization</p>
+<p>
+  In order to benefit from a synchronization between RSSOwl and Google Reader, please <a href="http://www.rssowl.org/node/279">download and install RSSOwl 2.1</a>.
+  To enable synchronization, follow these steps:
+  <ul>
+    <li>Import feeds from Google Reader using the import wizard (<i>File | Import | Synchronize with Google Reader</i>)</li>
+    <li>If needed, change clean up settings to set the number of news to download to a higher value (<i>Properties | Clean Up | Maximum number of news to keep</i>)
+  </ul>
+  Any feed that is imported from Google Reader will synchronize read-state, labels and starred state automatically. 
+  <br /><br />
+  <b>Note:</b> A <i>star</i> in Google Reader maps to the <i>sticky</i> state in RSSOwl.
+  <br /><br />
+  <b>Note:</b> If you are already subscribed to some of your feeds of your Google Reader account, you will have to re-import those feeds using the import wizard. You
+  can use a news bin to keep all your previously downloaded news or delete the old feed to benefit from the synchronized one.
+  <br /><br />
+</p>
+
+<p class="faqentry" id="item_gra">Advantages of using Google Reader articles synchronization in RSSOwl</p>
+<p>
+    The obvious advantage of enabling Google Reader in RSSOwl is keeping the articles read state, labels and starred state (sticky in RSSOwl) in sync between RSSOwl and
+    your Google Reader account.
+    <br /><br />
+    Another <b>great advantage</b> that is less obvious is using Google Reader in RSSOwl allows you to download and unlimited number of news from any feed even if the news
+    is old enough to no longer be part of the feed. Simply configure the number of news to keep per feed (<i>Properties | Clean Up | Maximum number of news to keep</i>) to
+    a high value (up to 1000) and RSSOwl will download all news until the limit is reached. Similar, even when you are on vacation for some weeks, as soon as RSSOwl loads
+    the feed after you are back, you will not loose any article.
+</p>
+
+<p class="faqentry" id="item_updates">How and when are feeds and articles synchronized in 2 ways?</p>
+<p>
+  Whenever you reload a feed, RSSOwl will download new articles from Google Reader as well as to update already existing articles with all changes that where made in Google Reader.
+  The number of articles being downloaded depends on your clean up settings (read on the <a href="#item_articles">next entry</a> for details).
+  <br /><br />
+  Whenever an article is changed in RSSOwl (this also includes news filters, not just user interaction), RSSOwl will inform Google Reader about the change a few seconds after the
+  change is made. In addition, changes are pushed to Google Reader every few minutes to handle the case where you are working offline and then later come online. This ensures that
+  pending updates are pushed to Google Reader properly. 
+  <br /><br />
+  When you quit or minimize RSSOwl, uncommitted items will be synchronized with Google Reader. If this fails (e.g. because the internet connection is already down), RSSOwl will remember the
+  uncommitted items and try synchronizing them the next time you start RSSOwl.
+  <br /><br />
+  You can find out more on the synchronization status from the related dialog (<i>Tools | Synchronization Status</i>).
+</p>
+
+<p class="faqentry" id="item_articles">How many articles are synchronized per feed?</p>
+<p>
+  Two settings control how many articles RSSOwl will download from Google Reader and they are both located in the Clean Up tab of a feeds properties (<i>Edit | Properties</i>). RSSOwl
+  will never download more articles than defined by the setting <i>Maximum number of news to keep</i>. <b>If this setting is not set, the default of articles to download will be 200</b>. In
+  addition, if you specify a <i>Maximum Age of News in Days</i>, RSSOwl will never download (or synchronize!) articles that are older than that.
+  <br /><br />
+  <b>Note:</b> You can also set these options globally for all feeds by changing them in <i>Tools | Preferences | Feeds | Clean Up</i>. You can safely change these values after you
+  have synchronized your subscriptions with Google Reader and RSSOwl will pick up the additional articles on the next reload as necessary.
+</p>
+
+<p class="faqentry" id="item_syncfail">Why is RSSOwl not synchronizing a particular feed with Google Reader?</p>
+<p>
+  Please run <i>Tools | Clean Up</i> to see if the feed shows up as being no longer synchronized with Google Reader. If the feed is still showing up in your Google Reader
+  account then please make sure you subscribed to the feed with a decoded URL instead of an encoded URL (you can see this from the URL if it contains the <i>%</i> character
+  or not. You can easily convert a URL to a decoded URL using an online service like <a href="http://meyerweb.com/eric/tools/dencoder/" rel="nofollow">here</a>.
+</p>
+
+<p class="faqentry" id="item_importer1">Why is RSSOwl not showing the same number of feeds I am subscribed to in Google Reader?</p>
+<p>
+  While articles get synchronized automatically, feeds are not. A new feed in Google Reader will only show up in RSSOwl when you import the feed using the Import wizard (<i>Synchronize with
+  Google Reader</i>). Similar, any feed you subscribe to in RSSOwl will not be pushed to Google Reader. This feature will eventually be added in the future, but not for 2.1.
+</p>
+
+<p class="faqentry" id="item_importer2">Why is Google Reader not showing the same number of feeds I am subscribed to in RSSOwl?</p>
+<p>
+  Same reasons as described <a href="#item_importer1">here</a>.
+</p>
+
+<p class="faqentry" id="item_unsubscribe">How can I automatically delete feeds I am no longer subscribed to in Google Reader?</p>
+<p>
+  Use the Clean Up wizard (<i>Tools | Clean Up</i>) and select the option <i>Delete feeds you are no longer subscribed to in Google Reader</i>.
+</p>
+
+<p class="faqentry" id="item_folderlabels">RSSOwl creates a Label for the Folder an article is in, why?</p>
+<p>
+  This is a known issue that RSSOwl currently can not work around. Google Reader itself treats folders like labels. There is an easy solution to prevent RSSOwl from using these labels:
+  <ul>
+    <li>Open <i>Tools | Preferences | Manage Labels</i></li>
+    <li>Delete all unwanted Labels RSSOwl added from Google Reader</li>
+  </ul>
+  RSSOwl will remember the labels you deleted and ignore them in subsequent synchronizations with Google Reader. Whenever you feel a specific label is missing from news, simply add it
+  to the list of labels to make sure its not on the list of ignored labels.
+</p>
+
+<p class="faqentry" id="item_integration">I want a deeper integration with Google Reader</p>
+<p>
+  We know that Google Reader has more features like sharing news or liking a news. Currently RSSOwl only supports article synchronization and importing subscriptions.
+</p>
+
+<p class="faqentry" id="item_labels">Some older news seem to miss labels I assigned</p>
+<p>
+  It seems that older news from Google Reader sometimes tend to return without labels assigned. RSSOwl is using a specific service from Google Reader to receive the contents of an article
+  and if Google Reader is not sending forth information about assigned labels, RSSOwl will not assign any. Another thing you should try is to explicitly add the label that is missing to
+  RSSOwl. Since RSSOwl keeps track of deleted labels, it could also be the case that the label you are missing was previously deleted.
+</p>
+
+<p class="faqentry" id="item_performance">Performance of synchronization is really bad</p>
+<p>
+  Please note that performance will be worse the more articles RSSOwl has to synchronize with Google Reader. You can help RSSOwl by leaving the clean up settings to the default value of 200 articles
+  to synchronize. You can use the archive to store news permanently as necessary.
+  <br /><br />
+  Note: We are constantly working on improving the synchronization performance. There is lots of improvements we can still do. If you are using a beta of RSSOwl, note that only the final release will have
+  the best performance.
+</p>-->
 
 <p class="faqentry" id="item_0">What are the requirements to run RSSOwl?</p>
 <p>
@@ -192,7 +317,7 @@
 <p class="faqentry" id="item_4b">Is it possible to install RSSOwl with a preset list of feeds?</p>
 <p>
   Yes! You can point RSSOwl to a OPML file that it should import on the first startup. Just start RSSOwl
-  like this: <i>rssowl -vmargs -Dimport=&lt;OPML File&gt;</i>. Refer to <a href="http://www.rssowl.org/help#item_7a">this FAQ entry</a> how to start RSSOwl
+  like this: <i>rssowl -vmargs -Dimport=&lt;OPML File&gt;</i>. Refer to <a href="http://www.rssowl.org#item_7a">this FAQ entry</a> how to start RSSOwl
   with a parameter like that. You can create such an OPML file by selecting
   <i>File | Export</i> from RSSOwl itself. It is even possible to include settings, labels and news filters.
 </p>
@@ -220,7 +345,7 @@
 <p>
   This entry will help you in case RSSOwl refuses to start up or you see errors showing up while using RSSOwl. You can help the developers
   making RSSOwl more reliable by <a href="mailto:crash-report@rssowl.org">letting them know</a> about the issues you see. Make sure to
-    attach the error log that you can find <a href="http://www.rssowl.org/help#item_5">here</a>.
+    attach the error log that you can find <a href="http://www.rssowl.org#item_5">here</a>.
   <br /><br />
   All the data of RSSOwl lives in a single database. Under certain circumstances, this database can get into a state where RSSOwl is no longer
   able to properly function. These circumstances usually are a computer crash or a power-cut. We built RSSOwl to be reliable even in these
@@ -254,7 +379,7 @@
     <br /><br />
     Rename the chosen backup to <b>rssowl.db</b> and start RSSOwl with a special startup parameter that will indicate the changes you made:<br />
     <pre>-vmargs -Drssowl.reindex=true -Xmx1024m</pre> 
-    Please refer to <a href="http://www.rssowl.org/help#item_7a">this FAQ entry</a> how to start RSSOwl with parameters like that.
+    Please refer to <a href="http://www.rssowl.org#item_7a">this FAQ entry</a> how to start RSSOwl with parameters like that.
     <br/><br/>
     In case none of the backups result in a working RSSOwl, you can still recover your list of subscriptions, saved searches, news bins, labels, news filters and settings by
     importing either <b>backup.opml</b> or <b>backup_weekly.opml</b> from the profile directory. The former is a daily backup while the latter is a backup from 
@@ -272,7 +397,7 @@
       <li>Finish and Restart</li>
     </ul>
     If RSSOwl still fails to work properly, consider opening a bug report at <a href="http://dev.rssowl.org" target="_blank">http://dev.rssowl.org</a>. Make sure to
-    attach the error log that you can find <a href="http://www.rssowl.org/help#item_5">here</a>.<br /><br />
+    attach the error log that you can find <a href="http://www.rssowl.org#item_5">here</a>.<br /><br />
     Once RSSOwl works again, make sure to start it as before without the extra startup parameters.
 </p>
 
@@ -328,7 +453,7 @@
     <li>Add a new startup property to rssowl named <b>-Dorg.eclipse.swt.browser.XULRunnerPath=[XULRunner Runtime Directory]</b></li>
     <li>Start RSSOwl and it will pick up the browser from the provided location </li>
   </ul>
-  Please refer to <a href="http://www.rssowl.org/help#item_7a">this FAQ entry</a> how to start RSSOwl with parameters like that.
+  Please refer to <a href="http://www.rssowl.org#item_7a">this FAQ entry</a> how to start RSSOwl with parameters like that.
 </p>
 
 <p class="faqentry" id="item_6c">How can I get the best performance out of RSSOwl?</p>
@@ -389,7 +514,7 @@
 <p>
   If your operating system language is different from the language you want RSSOwl to use in, you have to tell RSSOwl to use a specific language. In order to do so,
   start RSSOwl with an additional parameter <i>-nl</i> followed by the two letter language code, for example: <i>-nl de</i> for german. 
-  Refer to <a href="http://www.rssowl.org/help#item_7a">this FAQ entry</a> how to start RSSOwl with a parameter like that.
+  Refer to <a href="http://www.rssowl.org#item_7a">this FAQ entry</a> how to start RSSOwl with a parameter like that.
 </p>
 
 <p class="faqentry" id="item_langtrans">Some words in RSSOwl are wrong or not translated in my version</p>
@@ -452,7 +577,7 @@
 
 <p class="faqentry" id="item_9">What are the supported arguments of the launcher of RSSOwl?</p>
 <p>
-  Refer to <a href="http://www.rssowl.org/help#item_7a">this FAQ entry</a> how to start RSSOwl with a parameter like the following.
+  Refer to <a href="http://www.rssowl.org#item_7a">this FAQ entry</a> how to start RSSOwl with a parameter like the following.
   <ul>
     <li><i>-nosplash</i> will hide the splash screen on startup</li>
     <li><i>-data &lt;path&gt;</i> denotes the directory to use for storing the profile</li>
@@ -483,7 +608,7 @@
 <p class="faqentry" id="item_10">How do I disable the splash-screen on startup?</p>
 <p>
   Just pass <i>-noSplash</i> to the rssowl launcher. Example: <i>rssowl.exe -noSplash</i> on windows.
-  Refer to <a href="http://www.rssowl.org/help#item_7a">this FAQ entry</a> how to start RSSOwl
+  Refer to <a href="http://www.rssowl.org#item_7a">this FAQ entry</a> how to start RSSOwl
   with a parameter like that.
 </p>
 
@@ -597,7 +722,7 @@
   Yes! Simply run <i>File | Export</i> and select all your feeds, labels, filters and preferences. On the other
   PC, start RSSOwl and select <i>File | Import</i> to import everything back. 
   <br /><br />
-  In order to also keep your articles synchronized between different PCs, you should configure <a href="http://www.rssowl.org/help#item_gr">Google Reader Synchronization</a>.
+  In order to also keep your articles synchronized between different PCs, you should configure <a href="http://www.rssowl.org#item_gr">Google Reader Synchronization</a>.
 </p>
 
 <p class="faqentry" id="item_11aa">Is it possible to import subscriptions from Google Reader?</p>
@@ -695,7 +820,7 @@
     <li>Use the following format for the username: <i>DOMAIN\Username</i></li>
     <li>RSSOwl will then extract the domain from the username for NTLM authentication</li>
   </ul>
-  Refer to <a href="http://www.rssowl.org/help#item_7a">this FAQ entry</a> how to start RSSOwl
+  Refer to <a href="http://www.rssowl.org#item_7a">this FAQ entry</a> how to start RSSOwl
   with a parameter.
 </p>
 
@@ -703,7 +828,7 @@
 <p>
     RSSOwl checks for updates on each startup. This eventually brings up a dialog asking for proxy credentials.
   You can disable the automatic update check setting a startup parameter <i>-vmargs -DdisableUpdate=true</i>. 
-  Refer to <a href="http://www.rssowl.org/help#item_7a">this FAQ entry</a> how to start RSSOwl
+  Refer to <a href="http://www.rssowl.org#item_7a">this FAQ entry</a> how to start RSSOwl
   with a parameter.
 </p>
 
@@ -756,7 +881,7 @@
   RSSOwl 2.0 uses a couple of technologies that make it possible to add new features
     very easily and allows one to manage, search and read news in a way that is far beyond
     what RSSOwl 1.x supports. <br><br>
-    Please refer to <a href="http://www.rssowl.org/help#item_6c">this FAQ entry</a> how to
+    Please refer to <a href="http://www.rssowl.org#item_6c">this FAQ entry</a> how to
     improve RSSOwl for best performance.
     <br><br>
     If you are subscribed to more than 200 feeds, you will notice that RSSOwl 2.0 performs
