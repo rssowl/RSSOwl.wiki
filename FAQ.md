@@ -68,140 +68,14 @@
   <li><a href="#item_17">I have a question that is not answered in this FAQ. What can I do?</a></li>
 </ul>
 
-<!-- Answers Start Here -->
 
-<!--<p class="faqentry" id="item_unsub">Unsubscribing from Google Reader</p>
-<p>
-	Google will stop the Google Reader service end of June. To unsubscribe from Google Reader follow these simple steps:
-	<ul>
-		<li>In RSSOwl select Tools | Unsubscribe from Google Reader</li>
-		<li>Read the warning message, this action can not be undone</li>
-		<li>Click unsubscribe</li>
-		<li>Wait until the operation has finished</li>
-	</ul>
-  You can also delete your google credentials (Preferences | Passwords), however you should only do so if you decided to delete all feeds from the
-  Google Reader archive. Otherwise, if you ever want to reload one of the synchronized feeds, you would still be asked for the password. Once you have
-  removed all those feeds, we suggest to restart once to let RSSOwl finish some last synchronizations and then you can remove the credentials.
-  <br />
-  <br />
-	Currently we are not planning to support another synchronization service. If this status changes, we will announce it in our blog.
-</p>
-
-<p class="faqentry" id="item_gr">Details on RSSOwls support for Google Reader articles synchronization</p>
-<p>
-  In order to benefit from a synchronization between RSSOwl and Google Reader, please <a href="http://www.rssowl.org/node/279">download and install RSSOwl 2.1</a>.
-  To enable synchronization, follow these steps:
-  <ul>
-    <li>Import feeds from Google Reader using the import wizard (<i>File | Import | Synchronize with Google Reader</i>)</li>
-    <li>If needed, change clean up settings to set the number of news to download to a higher value (<i>Properties | Clean Up | Maximum number of news to keep</i>)
-  </ul>
-  Any feed that is imported from Google Reader will synchronize read-state, labels and starred state automatically. 
-  <br /><br />
-  <b>Note:</b> A <i>star</i> in Google Reader maps to the <i>sticky</i> state in RSSOwl.
-  <br /><br />
-  <b>Note:</b> If you are already subscribed to some of your feeds of your Google Reader account, you will have to re-import those feeds using the import wizard. You
-  can use a news bin to keep all your previously downloaded news or delete the old feed to benefit from the synchronized one.
-  <br /><br />
-</p>
-
-<p class="faqentry" id="item_gra">Advantages of using Google Reader articles synchronization in RSSOwl</p>
-<p>
-    The obvious advantage of enabling Google Reader in RSSOwl is keeping the articles read state, labels and starred state (sticky in RSSOwl) in sync between RSSOwl and
-    your Google Reader account.
-    <br /><br />
-    Another <b>great advantage</b> that is less obvious is using Google Reader in RSSOwl allows you to download and unlimited number of news from any feed even if the news
-    is old enough to no longer be part of the feed. Simply configure the number of news to keep per feed (<i>Properties | Clean Up | Maximum number of news to keep</i>) to
-    a high value (up to 1000) and RSSOwl will download all news until the limit is reached. Similar, even when you are on vacation for some weeks, as soon as RSSOwl loads
-    the feed after you are back, you will not loose any article.
-</p>
-
-<p class="faqentry" id="item_updates">How and when are feeds and articles synchronized in 2 ways?</p>
-<p>
-  Whenever you reload a feed, RSSOwl will download new articles from Google Reader as well as to update already existing articles with all changes that where made in Google Reader.
-  The number of articles being downloaded depends on your clean up settings (read on the <a href="#item_articles">next entry</a> for details).
-  <br /><br />
-  Whenever an article is changed in RSSOwl (this also includes news filters, not just user interaction), RSSOwl will inform Google Reader about the change a few seconds after the
-  change is made. In addition, changes are pushed to Google Reader every few minutes to handle the case where you are working offline and then later come online. This ensures that
-  pending updates are pushed to Google Reader properly. 
-  <br /><br />
-  When you quit or minimize RSSOwl, uncommitted items will be synchronized with Google Reader. If this fails (e.g. because the internet connection is already down), RSSOwl will remember the
-  uncommitted items and try synchronizing them the next time you start RSSOwl.
-  <br /><br />
-  You can find out more on the synchronization status from the related dialog (<i>Tools | Synchronization Status</i>).
-</p>
-
-<p class="faqentry" id="item_articles">How many articles are synchronized per feed?</p>
-<p>
-  Two settings control how many articles RSSOwl will download from Google Reader and they are both located in the Clean Up tab of a feeds properties (<i>Edit | Properties</i>). RSSOwl
-  will never download more articles than defined by the setting <i>Maximum number of news to keep</i>. <b>If this setting is not set, the default of articles to download will be 200</b>. In
-  addition, if you specify a <i>Maximum Age of News in Days</i>, RSSOwl will never download (or synchronize!) articles that are older than that.
-  <br /><br />
-  <b>Note:</b> You can also set these options globally for all feeds by changing them in <i>Tools | Preferences | Feeds | Clean Up</i>. You can safely change these values after you
-  have synchronized your subscriptions with Google Reader and RSSOwl will pick up the additional articles on the next reload as necessary.
-</p>
-
-<p class="faqentry" id="item_syncfail">Why is RSSOwl not synchronizing a particular feed with Google Reader?</p>
-<p>
-  Please run <i>Tools | Clean Up</i> to see if the feed shows up as being no longer synchronized with Google Reader. If the feed is still showing up in your Google Reader
-  account then please make sure you subscribed to the feed with a decoded URL instead of an encoded URL (you can see this from the URL if it contains the <i>%</i> character
-  or not. You can easily convert a URL to a decoded URL using an online service like <a href="http://meyerweb.com/eric/tools/dencoder/" rel="nofollow">here</a>.
-</p>
-
-<p class="faqentry" id="item_importer1">Why is RSSOwl not showing the same number of feeds I am subscribed to in Google Reader?</p>
-<p>
-  While articles get synchronized automatically, feeds are not. A new feed in Google Reader will only show up in RSSOwl when you import the feed using the Import wizard (<i>Synchronize with
-  Google Reader</i>). Similar, any feed you subscribe to in RSSOwl will not be pushed to Google Reader. This feature will eventually be added in the future, but not for 2.1.
-</p>
-
-<p class="faqentry" id="item_importer2">Why is Google Reader not showing the same number of feeds I am subscribed to in RSSOwl?</p>
-<p>
-  Same reasons as described <a href="#item_importer1">here</a>.
-</p>
-
-<p class="faqentry" id="item_unsubscribe">How can I automatically delete feeds I am no longer subscribed to in Google Reader?</p>
-<p>
-  Use the Clean Up wizard (<i>Tools | Clean Up</i>) and select the option <i>Delete feeds you are no longer subscribed to in Google Reader</i>.
-</p>
-
-<p class="faqentry" id="item_folderlabels">RSSOwl creates a Label for the Folder an article is in, why?</p>
-<p>
-  This is a known issue that RSSOwl currently can not work around. Google Reader itself treats folders like labels. There is an easy solution to prevent RSSOwl from using these labels:
-  <ul>
-    <li>Open <i>Tools | Preferences | Manage Labels</i></li>
-    <li>Delete all unwanted Labels RSSOwl added from Google Reader</li>
-  </ul>
-  RSSOwl will remember the labels you deleted and ignore them in subsequent synchronizations with Google Reader. Whenever you feel a specific label is missing from news, simply add it
-  to the list of labels to make sure its not on the list of ignored labels.
-</p>
-
-<p class="faqentry" id="item_integration">I want a deeper integration with Google Reader</p>
-<p>
-  We know that Google Reader has more features like sharing news or liking a news. Currently RSSOwl only supports article synchronization and importing subscriptions.
-</p>
-
-<p class="faqentry" id="item_labels">Some older news seem to miss labels I assigned</p>
-<p>
-  It seems that older news from Google Reader sometimes tend to return without labels assigned. RSSOwl is using a specific service from Google Reader to receive the contents of an article
-  and if Google Reader is not sending forth information about assigned labels, RSSOwl will not assign any. Another thing you should try is to explicitly add the label that is missing to
-  RSSOwl. Since RSSOwl keeps track of deleted labels, it could also be the case that the label you are missing was previously deleted.
-</p>
-
-<p class="faqentry" id="item_performance">Performance of synchronization is really bad</p>
-<p>
-  Please note that performance will be worse the more articles RSSOwl has to synchronize with Google Reader. You can help RSSOwl by leaving the clean up settings to the default value of 200 articles
-  to synchronize. You can use the archive to store news permanently as necessary.
-  <br /><br />
-  Note: We are constantly working on improving the synchronization performance. There is lots of improvements we can still do. If you are using a beta of RSSOwl, note that only the final release will have
-  the best performance.
-</p>-->
-
-<p class="faqentry" id="item_0">What are the requirements to run RSSOwl?</p>
+<a class="faqentry" id="item_0">What are the requirements to run RSSOwl?</a>
 <p>
   In order to run RSSOwl, make sure that <a href="http://java.com/en/download/manual.jsp" target="_blank">Java</a> is installed.
   We recommend using <b>version 6</b>, but <b>version 5</b> is sufficient too.
 </p>
 
-<p class="faqentry" id="item_1">I am not sure if I use the latest RSSOwl version.</p>
+<a class="faqentry" id="item_1">I am not sure if I use the latest RSSOwl version.</a>
 <p>
   To make sure you run the latest version of RSSOwl you might check for an update (just click <i>Help | Check for updates</i>). By default RSSOwl automatically performs 
   an update check after startup.<br /> This setting may be changed (just unselect <i>Tools | Preferences | View | Check for Program Updates after startup</i>).
