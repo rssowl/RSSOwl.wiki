@@ -69,7 +69,7 @@
 </ul>
 
 
-<a class="faqentry" name="item_0">What are the requirements to run RSSOwl?</a>
+<a class="faqentry" name="item_0"><b>What are the requirements to run RSSOwl?</b></a>
 <p>
   In order to run RSSOwl, make sure that <a href="http://java.com/en/download/manual.jsp" target="_blank">Java</a> is installed.
   We recommend using <b>version 6</b>, but <b>version 5</b> is sufficient too.
