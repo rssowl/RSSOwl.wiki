@@ -69,13 +69,13 @@
 </ul>
 
 
-<a class="faqentry" id="item_0">What are the requirements to run RSSOwl?</a>
+<a class="faqentry" name="item_0">What are the requirements to run RSSOwl?</a>
 <p>
   In order to run RSSOwl, make sure that <a href="http://java.com/en/download/manual.jsp" target="_blank">Java</a> is installed.
   We recommend using <b>version 6</b>, but <b>version 5</b> is sufficient too.
 </p>
 
-<a class="faqentry" id="item_1">I am not sure if I use the latest RSSOwl version.</a>
+<a class="faqentry" name="item_1">I am not sure if I use the latest RSSOwl version.</a>
 <p>
   To make sure you run the latest version of RSSOwl you might check for an update (just click <i>Help | Check for updates</i>). By default RSSOwl automatically performs 
   an update check after startup.<br /> This setting may be changed (just unselect <i>Tools | Preferences | View | Check for Program Updates after startup</i>).
