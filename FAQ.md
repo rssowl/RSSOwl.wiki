@@ -88,7 +88,7 @@
     to update your version to the latest one. Otherwise, simply copy the new RSSOwl into the same folder of the old RSSOwl, overwriting it.
 </p>
 
-<a class="faqentry" name="item_2a">Why is the automatic update not working?</p>
+<a class="faqentry" name="item_2a"><b>Why is the automatic update not working?</p>
 <p>
   This can happen in rare situations but is easy to solve. Follow these instructions:
   <ul>
@@ -120,7 +120,7 @@
     and RSSOwl 2 are not the same. Simply start RSSOwl 1 and all your data is back where you left it!
 </p>
 
-<a class="faqentry" name="item_4">How do I install RSSOwl into Eclipse?</p>
+<a class="faqentry" name="item_4"><b>How do I install RSSOwl into Eclipse?</p>
 <p>
   Instructions for <b>Eclipse 3.4.x</b>:
   <ul>
@@ -158,7 +158,7 @@
     </ul>
 </p>
 
-<a class="faqentry" name="item_4a">Can RSSOwl be installed silently and unattended?</p>
+<a class="faqentry" name="item_4a"><b>Can RSSOwl be installed silently and unattended?</p>
 <p>
   Yes! Just append /S to the installation executable for a silent install.
 </p>
@@ -188,7 +188,7 @@
 </p>
 
 
-<a class="faqentry" name="item_4b">Is it possible to install RSSOwl with a preset list of feeds?</p>
+<a class="faqentry" name="item_4b"><b>Is it possible to install RSSOwl with a preset list of feeds?</p>
 <p>
   Yes! You can point RSSOwl to a OPML file that it should import on the first startup. Just start RSSOwl
   like this: <i>rssowl -vmargs -Dimport=&lt;OPML File&gt;</i>. Refer to <a href="http://www.rssowl.org#item_7a">this FAQ entry</a> how to start RSSOwl
@@ -209,13 +209,13 @@
     </ul>
 </p>
 
-<a class="faqentry" name="item_runcleanup">General Advise before reading on</p>
+<a class="faqentry" name="item_runcleanup"><b>General Advise before reading on</p>
 <p>
   Many issues can be solved easily by running the clean up operation (<i>Tools | Clean-Up</i>). It will list some <b>recommended operations</b> and ask you
   for a restart to optimize your profile. If you continue to see issues after running the clean-up operation, read on in this FAQ.
 </p>
 
-<a class="faqentry" name="item_6">RSSOwl stopped working. What shall I do?</p>
+<a class="faqentry" name="item_6"><b>RSSOwl stopped working. What shall I do?</p>
 <p>
   This entry will help you in case RSSOwl refuses to start up or you see errors showing up while using RSSOwl. You can help the developers
   making RSSOwl more reliable by <a href="mailto:crash-report@rssowl.org">letting them know</a> about the issues you see. Make sure to
@@ -275,7 +275,7 @@
     Once RSSOwl works again, make sure to start it as before without the extra startup parameters.
 </p>
 
-<a class="faqentry" name="item_6g">RSSOwl consumes too much memory. What can I do?</p>
+<a class="faqentry" name="item_6g"><b>RSSOwl consumes too much memory. What can I do?</p>
 <p>
   There are <b>two solutions</b> to the out of memory problem. First, you can simply allow RSSOwl to <b>use more memory</b> and so it will be less likely that
   you see the problem again. And second, you can change RSSOwl's settings to perform better and use less memory.
@@ -309,7 +309,7 @@
   This makes RSSOwl perform good even if you are one of those that wants to keep every news ever downloaded in RSSOwl.
 </p>
 
-<a class="faqentry" name="item_6j">RSSOwl fails to create a Browser for reading news (Linux)!</p>
+<a class="faqentry" name="item_6j"><b>RSSOwl fails to create a Browser for reading news (Linux)!</p>
 <p>
   <b>Note:</b> Beginning with RSSOwl 2.1, a new logic was implemented to find a browser to use within RSSOwl. The steps are as follows:
   <ul>
@@ -330,7 +330,7 @@
   Please refer to <a href="http://www.rssowl.org#item_7a">this FAQ entry</a> how to start RSSOwl with parameters like that.
 </p>
 
-<a class="faqentry" name="item_6c">How can I get the best performance out of RSSOwl?</p>
+<a class="faqentry" name="item_6c"><b>How can I get the best performance out of RSSOwl?</p>
 <p>
   If RSSOwl is running slow for you or RSSOwl suddenly stopped working because your computer was running low on memory, here are some Tips and Tricks that will likely help you.
   <ul>
@@ -352,7 +352,7 @@
   This makes RSSOwl perform good even if you are one of those that wants to keep every news ever downloaded in RSSOwl.
 </p>
 
-<a class="faqentry" name="item_6d">Why is the profile folder consuming so much disk space?</p>
+<a class="faqentry" name="item_6d"><b>Why is the profile folder consuming so much disk space?</p>
 <p>
   All your subscriptions and news entries are stored into a database in the profile folder. The more subscriptions and news
   you have, the larger the database will get. In addition, RSSOwl performs frequent backups of your database.
@@ -365,7 +365,7 @@
   It is important to frequently run the Clean-Up wizard as this is the only method to reduce the size of the database after deleting subscriptions and news.
 </p>
 
-<a class="faqentry" name="item_6a">The embedded browser is not showing any content for a news, why?</p>
+<a class="faqentry" name="item_6a"><b>The embedded browser is not showing any content for a news, why?</p>
 <p>
   If RSSOwl is showing no content for any news you select or the embedded browser is showing an error, then maybe your firewall is blocking
   RSSOwl from using the embedded browser to display the content. Try turning off your firewall for a moment (while not being connected to the
@@ -373,53 +373,53 @@
   This is what RSSOwl uses to retrieve content from. Adding this exception is not causing any harm.
 </p>
 
-<a class="faqentry" name="item_6aa">RSSOwl behaves weird with GTK 2.18 (like Ubuntu and Fedora 12)</p>
+<a class="faqentry" name="item_6aa"><b>RSSOwl behaves weird with GTK 2.18 (like Ubuntu and Fedora 12)</p>
 <p>
   Please make sure that you are running RSSOwl 2.0.5 or later.
 </p>
 
-<a class="faqentry" name="item_64">How can I run RSSOwl on Windows 64 Bits?</p>
+<a class="faqentry" name="item_64"><b>How can I run RSSOwl on Windows 64 Bits?</p>
 <p>
   Just run RSSOwl like you would do on Windows 32 Bits, there is no need for an extra download. The Java Virtual machine that is necessary to run RSSOwl and
   any other Java application can run both 32 and 64 Bit applications.
 </p>
 
-<a class="faqentry" name="item_langerror">RSSOwl is not using the language if selected, why?</p>
+<a class="faqentry" name="item_langerror"><b>RSSOwl is not using the language if selected, why?</p>
 <p>
   If your operating system language is different from the language you want RSSOwl to use in, you have to tell RSSOwl to use a specific language. In order to do so,
   start RSSOwl with an additional parameter <i>-nl</i> followed by the two letter language code, for example: <i>-nl de</i> for german. 
   Refer to <a href="http://www.rssowl.org#item_7a">this FAQ entry</a> how to start RSSOwl with a parameter like that.
 </p>
 
-<a class="faqentry" name="item_langtrans">Some words in RSSOwl are wrong or not translated in my version</p>
+<a class="faqentry" name="item_langtrans"><b>Some words in RSSOwl are wrong or not translated in my version</p>
 <p>
   The translations of RSSOwl are provided by the community and there is lots of work involved. However, some words might be missing from the translation or translated
   wrong. In this case, you can help us out correcting the translation. Please <a href="http://wiki.rssowl.org/index.php/Translation">read on in our wiki</a> if you can help us.
 </p>
 
-<a class="faqentry" name="item_macfirewall">On Mac I am always being asked to allow incoming network connections for RSSOwl, why?</p>
+<a class="faqentry" name="item_macfirewall"><b>On Mac I am always being asked to allow incoming network connections for RSSOwl, why?</p>
 <p>
   Please refer to this news post on how to get rid of this annoying dialog: <a href="http://www.rssowl.org/node/311">http://www.rssowl.org/node/311</a>
 </p>
 
-<a class="faqentry" name="item_6b">I found a bug or would like to suggest an enhancement. Where can I report it?</p>
+<a class="faqentry" name="item_6b"><b>I found a bug or would like to suggest an enhancement. Where can I report it?</p>
 <p>
   We use our Forum to track suggestions and bug reports. Please report anything to <a href="http://dev.rssowl.org" target="_blank">http://dev.rssowl.org</a>.
 </p>
 
-<a class="faqentry" name="item_7">Is there any tutorial available?</p>
+<a class="faqentry" name="item_7"><b>Is there any tutorial available?</p>
 <p>
   Yes! Just select <i>Help | Tutorial</i> or press <i>F1</i>. You can also take a look at the <a href="http://www.rssowl.org/overview">Overview</a> page on this web site that
   describes many of the features in RSSOwl.
 </p>
 
-<a class="faqentry" name="item_uselang">Can I use RSSOwl in my language?</p>
+<a class="faqentry" name="item_uselang"><b>Can I use RSSOwl in my language?</p>
 <p>
   Yes! RSSOwl is translated into different languages. You can either download a translated version from our <a href="http://www.rssowl.org/download">downloads page</a> or install additional languages into
   your RSSOwl (<i>Tools | Language | Download Additional Languages</i>). If your language is not supported yet, you can <a href="http://www.rssowl.org/node/287">help us</a>.
 </p>
 
-<a class="faqentry" name="item_7a">How can I start RSSOwl with specific parameters?</p>
+<a class="faqentry" name="item_7a"><b>How can I start RSSOwl with specific parameters?</p>
 <p>
   At some point you might want to start RSSOwl with a specific parameter to control some specific behavior or restore to a previous backup. Please follow this advise depending
   on the operating system you are running RSSOwl on:<br /><br />
@@ -449,7 +449,7 @@
   </ul>
 </p>
 
-<a class="faqentry" name="item_9">What are the supported arguments of the launcher of RSSOwl?</p>
+<a class="faqentry" name="item_9"><b>What are the supported arguments of the launcher of RSSOwl?</p>
 <p>
   Refer to <a href="http://www.rssowl.org#item_7a">this FAQ entry</a> how to start RSSOwl with a parameter like the following.
   <ul>
@@ -479,14 +479,14 @@
   </ul>
 </p>
 
-<a class="faqentry" name="item_10">How do I disable the splash-screen on startup?</p>
+<a class="faqentry" name="item_10"><b>How do I disable the splash-screen on startup?</p>
 <p>
   Just pass <i>-noSplash</i> to the rssowl launcher. Example: <i>rssowl.exe -noSplash</i> on windows.
   Refer to <a href="http://www.rssowl.org#item_7a">this FAQ entry</a> how to start RSSOwl
   with a parameter like that.
 </p>
 
-<a class="faqentry" name="item_10a">What are the steps to use Mozilla as Browser in RSSOwl?</p>
+<a class="faqentry" name="item_10a"><b>What are the steps to use Mozilla as Browser in RSSOwl?</p>
 <p>
   Note that using Mozilla as Browser in RSSOwl lacks quite some features over using
     Internet Explorer. If your only concern against using IE is it's vulnerability against
@@ -512,7 +512,7 @@
     </ul>
 </p>
   
-<a class="faqentry" name="item_hotlink">Some images are not being displayed in articles, why?</p>
+<a class="faqentry" name="item_hotlink"><b>Some images are not being displayed in articles, why?</p>
 <p>
   This is a known issue called hotlink protection and there is a workaround at least on Windows when using XULRunner:
   <ul>
@@ -524,18 +524,18 @@
   </ul>
 </p>
 
-<a class="faqentry" name="item_10b">Ctrl+C stops working when I use Mozilla as Browser!</p>
+<a class="faqentry" name="item_10b"><b>Ctrl+C stops working when I use Mozilla as Browser!</p>
 <p>
   This is a known issue. To solve it, you have to remove the keybinding for <i>Copy</i> in <i>Tools | Preferences | Overview | Keys</i>.
 </p>
 
-<a class="faqentry" name="item_10c">Is it risky to use the Internet Explorer in RSSOwl?</p>
+<a class="faqentry" name="item_10c"><b>Is it risky to use the Internet Explorer in RSSOwl?</p>
 <p>
   RSSOwl helps making the embedded Internet Explorer more secure by disabling JavaScript by default. You can change this in <i>Tools | Preferences | Browser</i>. You can also
   globally disable to load media content for news (<i>Tools | Preferences | Feeds | Reading</i>).
 </p>
 
-<a class="faqentry" name="item_notkeys">What key bindings does the notifier support?</p>
+<a class="faqentry" name="item_notkeys"><b>What key bindings does the notifier support?</p>
 <p>
   The notification window showing incoming news supports the following key bindings provided it has the keyboard focus:
   <ul>
@@ -551,13 +551,13 @@
   </ul>
 </p>
 
-<a class="faqentry" name="item_10d">How can I bring back the Internet Explorer as Browser in RSSOwl on Windows?</p>
+<a class="faqentry" name="item_10d"><b>How can I bring back the Internet Explorer as Browser in RSSOwl on Windows?</p>
 <p>
   Execute <i>xulrunner.exe --unregister-global</i> from the command line. If that does not work, you can force to use Internet Explorer
   by starting RSSOwl with the parameter <i>-vmargs -DnoXulrunner</i>.
 </p>
 
-<a class="faqentry" name="item_10d1">I am hearing annoying click sounds while using RSSOwl</p>
+<a class="faqentry" name="item_10d1"><b>I am hearing annoying click sounds while using RSSOwl</p>
 <p>
   Here are the steps to turn off the click sounds when using RSSOwl:
   <ul>
@@ -568,7 +568,7 @@
   </ul>
 </p>
 
-<a class="faqentry" name="item_10d2">RSSOwl refuses to open my feed on startup!</p>
+<a class="faqentry" name="item_10d2"><b>RSSOwl refuses to open my feed on startup!</p>
 <p>
   Beginning with RSSOwl 2.0.4, the behavior of feeds that open on startup has changed slightly in case you have disabled tabs in preferences. There is a conflicting
   option that is enabled by default that will reopen the last opened feed on startup. If tabs are not enabled, then only one tab can be displayed at the same time.
@@ -580,7 +580,7 @@
   </ul>
 </p>
 
-<a class="faqentry" name="item_10e">Can links open external in the background?</p>
+<a class="faqentry" name="item_10e"><b>Can links open external in the background?</p>
 <p>
   If the browser supports a startup parameter to open links in the background, you can simply append it after the
   path for the browser executable in preferences. For Firefox, you can do this:
@@ -591,7 +591,7 @@
   </ul>
 </p>
 
-<a class="faqentry" name="item_11a">Is it possible to use RSSOwl on a different PC and keep my settings and articles?</p>
+<a class="faqentry" name="item_11a"><b>Is it possible to use RSSOwl on a different PC and keep my settings and articles?</p>
 <p>
   Yes! Simply run <i>File | Export</i> and select all your feeds, labels, filters and preferences. On the other
   PC, start RSSOwl and select <i>File | Import</i> to import everything back. 
@@ -599,7 +599,7 @@
   In order to also keep your articles synchronized between different PCs, you should configure <a href="http://www.rssowl.org#item_gr">Google Reader Synchronization</a>.
 </p>
 
-<a class="faqentry" name="item_11aa">Is it possible to import subscriptions from Google Reader?</p>
+<a class="faqentry" name="item_11aa"><b>Is it possible to import subscriptions from Google Reader?</p>
 <p>
   Yes! Simply run <i>File | Import</i> and select to import from Google Reader. 
 </p>
@@ -609,7 +609,7 @@
   RSSOwl is supporting RSS versions 0.91, 0.92 and 2.0, RDF version 1.0, Atom Syndication Format 0.3, 1.0 and OPML.
 </p>
 
-<a class="faqentry" name="item_11b1">What are the steps to install an add-on to RSSOwl?</p>
+<a class="faqentry" name="item_11b1"><b>What are the steps to install an add-on to RSSOwl?</p>
 <p>
   <ul>
     <li>Select <i>Tools | Add-ons | Find Add-ons</i></li>
@@ -618,7 +618,7 @@
   </ul> 
 </p>
 
-<a class="faqentry" name="item_11b2">What are the steps to uninstall an add-on from RSSOwl?</p>
+<a class="faqentry" name="item_11b2"><b>What are the steps to uninstall an add-on from RSSOwl?</p>
 <p>
   Uninstalling add-ons in RSSOwl is a 2-step process. At first, the add-on has to be disabled before
   it can be uninstalled. A disabled add-on can always be enabled again later if you think that you want
@@ -639,26 +639,26 @@
   </ul>
 </p>
 
-<a class="faqentry" name="item_11ba">Can I read my newsgroups in RSSOwl?</p>
+<a class="faqentry" name="item_11ba"><b>Can I read my newsgroups in RSSOwl?</p>
 <p>
   With a separate add-on you can read any newsgroup inside RSSOwl as if the newsgroup was a normal feed. To install the add-on
   select <i>Tools | Add-ons | Find Add-ons</i> and choose the <i>Simple Newsgroup Support</i> from the list. To add a new newsgroup, 
   simply create a new bookmark and use the following format for the Link: <i>news://server/groupname</i> (e.g. <i>news://news.eclipse.org/eclipse.platform.swt</i>).
 </p>
 
-<a class="faqentry" name="item_11c">How can I search for more news feeds?</p>
+<a class="faqentry" name="item_11c"><b>How can I search for more news feeds?</p>
 <p>
   Use the Import Wizard (<i>Tools | Find more Feeds</i>) to either search for feeds by keyword or from a web site of your interest.
 </p>
 
-<a class="faqentry" name="item_11d">Is it possible to read Newsfeeds from a source that needs authentification?</p>
+<a class="faqentry" name="item_11d"><b>Is it possible to read Newsfeeds from a source that needs authentification?</p>
 <p>
   If RSSOwl attemps to open a newsfeed from a site that is protected with a username and password it opens a dialog for 
   you to authenticate. After a successfull authentification the newsfeed is displayed. You can manage stored passwords
   from <i>Tools | Preferences | Passwords</i> and even assign a master password to protect them.
 </p>
 
-<a class="faqentry" name="item_11d1">Is it possible have different authentification for the same feed?</p>
+<a class="faqentry" name="item_11d1"><b>Is it possible have different authentification for the same feed?</p>
 <p>
   Yes. However, you need to let RSSOwl know. The following is an example for how to achieve this with the
   RSS feed of a GMail account. We want to subscribe to the GMail account with 2 different accounts:
@@ -680,7 +680,7 @@
   </ul>
 </p>
 
-<a class="faqentry" name="item_11e">Is it possible to use a proxy server with RSSOwl?</p>
+<a class="faqentry" name="item_11e"><b>Is it possible to use a proxy server with RSSOwl?</p>
 <p>
     Yes! Configure the proxy in <i>Tools | Preferences | Overview | Network Connections</i>.
 </p>
@@ -698,7 +698,7 @@
   with a parameter.
 </p>
 
-<a class="faqentry" name="item_proxyauth">Why am I asked for proxy credentials on each startup?</p>
+<a class="faqentry" name="item_proxyauth"><b>Why am I asked for proxy credentials on each startup?</p>
 <p>
     RSSOwl checks for updates on each startup. This eventually brings up a dialog asking for proxy credentials.
   You can disable the automatic update check setting a startup parameter <i>-vmargs -DdisableUpdate=true</i>. 
@@ -706,24 +706,24 @@
   with a parameter.
 </p>
 
-<a class="faqentry" name="item_pdf">Is it possible to convert an article to PDF?</p>
+<a class="faqentry" name="item_pdf"><b>Is it possible to convert an article to PDF?</p>
 <p>
   Yes! Just select the article and select <b>PrintFriendly</b> from the list of share providers (<i>News | Share News</i>).
 </p>
 
-<a class="faqentry" name="item_12a">Is it possible to filter out media content from news?</p>
+<a class="faqentry" name="item_12a"><b>Is it possible to filter out media content from news?</p>
 <p>
   Yes! You can configure this globally (<i>Tools | Preferences | Feeds | Display</i>) or per feed (<i>Edit | Properties | Display</i>).
 </p>
 
-<a class="faqentry" name="item_12b">What are the steps to show Flash content on Linux?</p>
+<a class="faqentry" name="item_12b"><b>What are the steps to show Flash content on Linux?</p>
 <p>
   The Browser looks for plug-ins in ~/.mozilla/plugins and &lt;nativeBrowserDir&gt;/plugins.  
   If a plug-in is installed anywhere else then MOZ_PLUGIN_PATH must be set in order to find it, see 
   <a target="_blank" href="http://www.eclipse.org/swt/faq.php#mozillaplugins" target="_blank">http://www.eclipse.org/swt/faq.php#mozillaplugins</a>.
 </p>
 
-<a class="faqentry" name="item_12c">Why do I see duplicate news or old news marked as updated or missing news?</p>
+<a class="faqentry" name="item_12c"><b>Why do I see duplicate news or old news marked as updated or missing news?</p>
 <p>
   <b>Note:</b> Beginning with RSSOwl 2.1 this feature can be turned off (<i>Tools | Preferences | Feeds | Reading | Mark Duplicate News as Read</i>).
   <br /><br />
@@ -750,7 +750,7 @@
   title of a news is identical to the local version but the content is different, RSSOwl will not indicate this as an update.
 </p>
 
-<a class="faqentry" name="item_13">Why is RSSOwl 2.0 consuming more memory compared to 1.x?</p>
+<a class="faqentry" name="item_13"><b>Why is RSSOwl 2.0 consuming more memory compared to 1.x?</p>
 <p>
   RSSOwl 2.0 uses a couple of technologies that make it possible to add new features
     very easily and allows one to manage, search and read news in a way that is far beyond
@@ -762,24 +762,24 @@
     a lot better compared to RSSOwl 1.x
 </p>
 
-<a class="faqentry" name="item_14">Why is RSSOwl 2.0 15 MB in size compared to 5 MB for RSSOwl 1.x?</p>
+<a class="faqentry" name="item_14"><b>Why is RSSOwl 2.0 15 MB in size compared to 5 MB for RSSOwl 1.x?</p>
 <p>
    Because RSSOwl 2.0 is at least three times cooler than any previous version ;-).
 </p>
 
-<a class="faqentry" name="item_15">Is it possible to contact the developers?</p>
+<a class="faqentry" name="item_15"><b>Is it possible to contact the developers?</p>
 <p>
   Either <a href="http://www.rssowl.org/contact">contact</a> Benjamin, or visit us
     in our IRC Channel <a href="irc://irc.freenode.net/rssowl">#rssowl</a> at irc.freenode.net. Also
     consider visiting our <a href="http://sourceforge.net/projects/rssowl/forums" target="_blank">public forums</a> to ask questions. 
 </p>
 
-<a class="faqentry" name="item_16">Is there instructions on how to build RSSOwl from source?</p>
+<a class="faqentry" name="item_16"><b>Is there instructions on how to build RSSOwl from source?</p>
 <p>
   <a href="http://wiki.rssowl.org/index.php/Build_RSSOwl_2.0" target="_blank">Yes!</a>
 </p>
 
-<a class="faqentry" name="item_17">I have a question that is not answered in this FAQ. What can I do?</p>
+<a class="faqentry" name="item_17"><b>I have a question that is not answered in this FAQ. What can I do?</p>
 <p>
   Consider starting the RSSOwl Tutorial from <i>Help | Tutorial</i> that will help you getting started with RSSOwl.
   You can also use our <a href="http://sourceforge.net/projects/rssowl/forums" target="_blank">public forums</a> to ask questions. 
