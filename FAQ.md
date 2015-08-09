@@ -81,7 +81,7 @@
   an update check after startup.<br /> This setting may be changed (just unselect <i>Tools | Preferences | View | Check for Program Updates after startup</i>).
 </p>
 
-<a class="faqentry" name="item_2">How do I update from previous versions?</p>
+<a class="faqentry" name="item_2"><b>How do I update from previous versions?</p>
 <p>
   Updating an existing RSSOwl is very easy! All settings and subscriptions are stored in your user-home directory in a 
     folder called ".rssowl2" that is independent from RSSOwl's installation folder. We recommend using <i>Help | Check for updates</i>
@@ -98,7 +98,7 @@
   </ul>
 </p>
 
-<a class="faqentry" name="item_3">How do I update from RSSOwl 1 to RSSOwl 2?</p>
+<a class="faqentry" name="item_3"><b>How do I update from RSSOwl 1 to RSSOwl 2?</p>
 <p>
     There is no way of migrating all your data from the ancient RSSOwl 1 to RSSOwl 2, sorry. You can however
     easily rescue your list of subscriptions and folders to RSSOwl 2. This is not too bad because RSSOwl 1 was
